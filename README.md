@@ -1,4 +1,4 @@
-\# Repositorio repaso
+# Repositorio repaso
 
-Utilizado para repasar
+Utilizado para repasar **git**
 
